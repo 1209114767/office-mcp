@@ -36,6 +36,9 @@ dependencies = [
     "xlsxwriter>=3.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/1209114767/office-mcp"
+
 [project.optional-dependencies]
 dev = [
     "pytest>=8",
